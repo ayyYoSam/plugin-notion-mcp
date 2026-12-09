@@ -1,4 +1,4 @@
-# Plugin MCP
+# Notion Plugin MCP
 
 [![CI](https://github.com/ayyYoSam/plugin-notion-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/ayyYoSam/plugin-notion-mcp/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/plugin-notion-mcp.svg)](https://www.npmjs.com/package/plugin-notion-mcp)
